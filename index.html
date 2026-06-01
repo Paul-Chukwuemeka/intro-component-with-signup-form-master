@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <title>Frontend Mentor | Intro component with sign up form</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="left">
+      <h1>Learn to code by watching others</h1>
+      <p>
+        See how experienced developers solve problems in real-time. Watching
+        scripted tutorials is great, but understanding how developers think is
+        invaluable.
+      </p>
+    </div>
+    <div class="right">
+      <p class="deal">
+        <span>Try it free 7 days</span> then $20/mo. thereafter
+      </p>
+
+      <form>
+        <div id="firstname">
+          <input type="text" placeholder="First name" name="firstname" />
+          <img src="./images/icon-error.svg" alt="" />
+          <p>First Name cannot be empty</p>
+        </div>
+        <div id="lastname">
+          <input type="text" placeholder="Last name" name="lastname" />
+          <img src="./images/icon-error.svg" alt="" />
+          <p>Last Name cannot be empty</p>
+        </div>
+        <div id="email" class="">
+          <input
+            type="text"
+            style="text-transform: none"
+            placeholder="Email Address"
+            name="email"
+          />
+          <img src="./images/icon-error.svg" alt="" />
+          <p>Email cannot be empty</p>
+          <p class="alt-error">Looks this is not an email</p>
+        </div>
+        <div id="password">
+          <input
+            type="password"
+            style="text-transform: none"
+            placeholder="Password"
+            name="password"
+            
+          />
+          <img src="./images/icon-error.svg" alt="" />
+          <p>Password cannot be empty</p>
+          <p class="alt-error">Password must be more than 8 digits</p>
+        </div>
+
+        <button>Claim your free trial</button>
+        <p class="terms">
+          By clicking the button, you are agreeing to our
+          <span> Terms and Services</span>.
+        </p>
+      </form>
+    </div>
+  </body>
+  <script src="app.js"></script>
+</html>
